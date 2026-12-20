@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35312.102
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Monster Fight Simulator", "Monster Fight Simulator\Monster Fight Simulator.csproj", "{10B924CB-98B0-4C23-B9FF-2CE8ACE3717B}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{10B924CB-98B0-4C23-B9FF-2CE8ACE3717B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{10B924CB-98B0-4C23-B9FF-2CE8ACE3717B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{10B924CB-98B0-4C23-B9FF-2CE8ACE3717B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{10B924CB-98B0-4C23-B9FF-2CE8ACE3717B}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E4177BBC-2629-4932-AD5B-E45F9486013B}
+	EndGlobalSection
+EndGlobal
