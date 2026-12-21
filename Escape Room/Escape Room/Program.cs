@@ -1,6 +1,6 @@
 ﻿using System.Text;
 
-namespace The_Escaperoom_V._3._0
+namespace EscapeRoom
 {
     internal class Program
     {
