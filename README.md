@@ -1,6 +1,6 @@
 # C# Fundamentals
 
-Four console applications from my first semester, built with C# and .NET 8. I started with a grid-based game and a combat simulator, then explored how to express the same sorting task in three ways and how to make 3D vectors behave like numbers.
+I built four console projects in my first semester with C# and .NET 8. The first two are games. The other two cover sorting algorithms and vector maths.
 
 ## Games
 
@@ -65,4 +65,4 @@ dotnet run --project Checks -c Release
 
 The 63 checks cover all three sorting algorithms in three modes, vector operations and damage handling. Empty arrays and single elements are tested directly even though the sorting menu accepts 4 to 20 values. Interactive gameplay and menus require manual testing.
 
-The original coursework includes source comments crediting course material and AI assistance on individual methods. The automated checks were added later during portfolio preparation.
+I added the tests after the semester. The original source comments credit the course material and identify the methods where I used Perplexity AI.
